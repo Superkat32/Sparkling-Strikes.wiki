@@ -2,7 +2,7 @@
 Here, you can find information about Sparkling Strikes' multiple config options!
 
 # Modrinth
-TBD
+Coming soon!
 
 # The Config
 ![config](https://user-images.githubusercontent.com/89557012/225191536-1727b01e-5dcf-4d19-84d3-7d2796cd70be.png)
